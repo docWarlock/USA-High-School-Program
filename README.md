@@ -8,6 +8,31 @@ This project tracks credible online programs that allow a student to remain enro
 
 This is not a directory of every full-time virtual school. The priority is programs resembling [The University of Texas High School (UTHS)](https://highschool.utexas.edu/): individual-course enrollment, documented academic credit, online delivery, and a supported path to acceleration.
 
+## Contents
+
+- [Read this first](#read-this-first)
+- [Best nationwide and multi-state options](#best-nationwide--multi-state-options)
+- [50-state reference](#50-state-reference)
+- [Strongest programs for students in grades 7 or 8](#strongest-programs-for-a-7th8th-grader-trying-to-get-ahead)
+- [Acceleration checklist](#suggested-acceleration-checklist)
+- [Research sources](#research-notes--primary-evidence-used-for-the-high-confidence-entries)
+- [Maintainer status and contributions](#maintainer-status)
+
+### Jump to a state
+
+| | | | | |
+|---|---|---|---|---|
+| [Alabama](#alabama) | [Alaska](#alaska) | [Arizona](#arizona) | [Arkansas](#arkansas) | [California](#california) |
+| [Colorado](#colorado) | [Connecticut](#connecticut) | [Delaware](#delaware) | [Florida](#florida) | [Georgia](#georgia) |
+| [Hawaii](#hawaii) | [Idaho](#idaho) | [Illinois](#illinois) | [Indiana](#indiana) | [Iowa](#iowa) |
+| [Kansas](#kansas) | [Kentucky](#kentucky) | [Louisiana](#louisiana) | [Maine](#maine) | [Maryland](#maryland) |
+| [Massachusetts](#massachusetts) | [Michigan](#michigan) | [Minnesota](#minnesota) | [Mississippi](#mississippi) | [Missouri](#missouri) |
+| [Montana](#montana) | [Nebraska](#nebraska) | [Nevada](#nevada) | [New Hampshire](#new-hampshire) | [New Jersey](#new-jersey) |
+| [New Mexico](#new-mexico) | [New York](#new-york) | [North Carolina](#north-carolina) | [North Dakota](#north-dakota) | [Ohio](#ohio) |
+| [Oklahoma](#oklahoma) | [Oregon](#oregon) | [Pennsylvania](#pennsylvania) | [Rhode Island](#rhode-island) | [South Carolina](#south-carolina) |
+| [South Dakota](#south-dakota) | [Tennessee](#tennessee) | [Texas](#texas) | [Utah](#utah) | [Vermont](#vermont) |
+| [Virginia](#virginia) | [Washington](#washington) | [West Virginia](#west-virginia) | [Wisconsin](#wisconsin) | [Wyoming](#wyoming) |
+
 ## Read this first
 
 A course being online—or its provider being accredited—does **not** automatically require another school to accept or record the credit. Before enrolling, obtain written confirmation from the student's counselor or registrar that the specific course will be accepted and determine how it will affect the transcript, GPA, prerequisites, graduation requirements, NCAA eligibility, and class rank.
@@ -39,6 +64,8 @@ These letters rate how closely a program fits this project's use case; they do *
 - **MS → HS** — official evidence supports at least some middle-school students taking high-school-level or high-school-credit coursework. “Conditional” means prerequisites, placement, or home-school approval apply.
 - **Diploma** — the provider also operates a full diploma pathway; this is separate from individual-course enrollment.
 - **Pacing** — “Self-paced” means no scheduled class meetings, although completion windows or activity requirements may still apply. “Scheduled” means regular class meetings or fixed seminar times apply.
+- **Per-course cost** — the listed price is tuition for the course unit described and may exclude books, materials, application fees, extensions, proctoring, or transcript fees.
+- **Full-time/diploma cost** — “Free” always refers only to students who meet the stated residency, age, enrollment, and funding requirements. “Course-priced” means there is no separate flat tuition; the student pays for the courses required for the diploma.
 
 ---
 
@@ -46,16 +73,16 @@ These letters rate how closely a program fits this project's use case; they do *
 
 These are important because many states do **not** operate a true UTHS equivalent.
 
-| Program | Base | Individual | MS → HS | Diploma | Pacing | Official evidence |
-|---|---|---:|---:|---:|---|---|
-| **UT High School (UTHS)** | Texas / UT Austin | ✅ | Conditional | ✅ | Self-paced within 140 days | [Independent courses](https://highschool.utexas.edu/independent-courses); [grades 6–8 prerequisites](https://highschool.utexas.edu/gt); [diploma program](https://highschool.utexas.edu/texas-diploma-program) |
-| **Virtual Learning Academy Charter School (VLACS)** | New Hampshire | ✅ | Conditional | ✅ | Self-paced, competency-based | [Middle-school eligibility and tuition](https://vlacs.org/programs/middle-school/); [school profile](https://vlacs.org/about/school-profile/) |
-| **University of Nebraska High School (UNHS)** | Nebraska | ✅ | ✅ | ✅ | Self-paced; 5–52 weeks | [Courses and age eligibility](https://highschool.nebraska.edu/courses/); [accreditation and enrollment options](https://highschool.nebraska.edu/about/) |
-| **Mizzou Academy / University of Missouri High School** | Missouri | ✅ | — | ✅ | Varies; middle-school courses are self-paced | [Individual courses and diploma](https://mizzouacademy.missouri.edu/programs-solutions/); [middle-school pacing](https://mizzouacademy.missouri.edu/middle-school/) |
-| **Indiana University High School (IUHS)** | Indiana | ✅ | — | ✅ | Asynchronous or semi-synchronous; 6–26 weeks | [Supplemental and diploma enrollment](https://iuhighschool.iu.edu/admissions/enrollment-options.html); [course formats and time limits](https://handbook.iuhighschool.iu.edu/course-format/) |
-| **ASU Prep Digital / ASU Prep Global Academy** | Arizona / ASU | ✅ | Conditional | ✅ | Flexible, teacher-led | [Course and part-time options](https://www.asuprepdigital.org/online-k-12-courses/); [diploma pathway](https://www.asuprepdigital.org/online-high-school-program/); [Arizona tuition rules](https://www.asuprepdigital.org/tuition/) |
-| **Stanford Online High School** | California | ✅ | Conditional | ✅ | Scheduled live seminars | [Grades and instructional model](https://ohs.stanford.edu/); [application and enrollment options](https://ohs.stanford.edu/apply); [graduation requirements](https://ohs.stanford.edu/academics/graduation-requirements) |
-| **BYU Independent Study High School** | Utah / BYU | ✅ | — | — | Self-paced; up to 12 months | [High-school courses](https://is.byu.edu/hs); [program overview](https://is.byu.edu/) |
+| Program | Individual | MS → HS | Pacing | Per-course cost | Full-time/diploma cost | Official evidence |
+|---|---:|---:|---|---|---|---|
+| **UT High School (UTHS)** | ✅ | Conditional | Self-paced within 140 days | $260 per semester course; $275 for Art and Spanish | **Free** for eligible Texas residents under 21; non-Texas diploma program is course-priced | [courses and fees](https://highschool.utexas.edu/independent-courses); [grades 6–8 prerequisites](https://highschool.utexas.edu/gt); [Texas diploma eligibility](https://highschool.utexas.edu/texas-diploma-program) |
+| **Virtual Learning Academy Charter School (VLACS)** | ✅ | Conditional | Self-paced, competency-based | **Free** for NH K–12 residents; nonresidents: $592.80 per 0.5 credit or $1,185.60 per credit | **Free** for eligible NH residents under 21; nonresidents pay by course load | [tuition](https://vlacs.org/tuition/); [middle-school eligibility](https://vlacs.org/programs/middle-school/); [diploma eligibility](https://vlacs.org/pathways-to-graduation/) |
+| **University of Nebraska High School (UNHS)** | ✅ | ✅ | Self-paced; 5–52 weeks | Standard 0.5-credit course including required fee: $250 Nebraska / $300 nonresident; digital course packs cost $50 more | Not free; approximately $3,000 per typical 10-course year, plus materials | [tuition and fees](https://highschool.nebraska.edu/forms-and-policies/faq/tuition-fees); [courses and age eligibility](https://highschool.nebraska.edu/courses/) |
+| **Mizzou Academy / University of Missouri High School** | ✅ | — | Varies; middle-school courses are self-paced | $600 per 0.5 credit; qualifying Missouri residents, U.S. permanent-resident diploma students, and active-duty military families receive 40% off | Not free; course-priced, plus a $100 diploma application fee | [tuition and discounts](https://mizzouacademy.missouri.edu/tuition-fees/); [individual courses and diploma](https://mizzouacademy.missouri.edu/programs-solutions/) |
+| **Indiana University High School (IUHS)** | ✅ | — | Asynchronous or semi-synchronous; 6–26 weeks | $231 tuition + $60 service fee per course; textbooks vary | Not free; course-priced, plus a $46.25 diploma application fee | [tuition and fees](https://iuhighschool.iu.edu/admissions/tuition-fees.html); [enrollment options](https://iuhighschool.iu.edu/admissions/enrollment-options.html) |
+| **ASU Prep Digital / ASU Prep Global Academy** | ✅ | Conditional | Flexible, teacher-led | Arizona public-school part-time allowance: $0; Global Academy per 0.5 credit: $495 AZ private-pay / $520 U.S. nonresident / $770 international | **Free** for eligible Arizona public-school students; Global Academy: $7,400 AZ private-pay / $8,650 U.S. nonresident / $10,500 international annually | [Arizona tuition](https://www.asuprepdigital.org/tuition/); [2026–27 Global Academy tuition](https://www.asuprepglobalacademy.org/tuition/); [course eligibility](https://www.asuprepdigital.org/online-k-12-courses/) |
+| **Stanford Online High School** | ✅ | Conditional | Scheduled live seminars | $6,380 for one year-long course in 2026–27 | Not free; $31,900 full-time in 2026–27; financial aid is available | [2026–27 tuition](https://ohs.stanford.edu/tuition); [enrollment options](https://ohs.stanford.edu/apply) |
+| **BYU Independent Study High School** | ✅ | — | Self-paced; up to 12 months | Per 0.5 credit: $130 best-value / $215 standard / $319 specialized; materials may cost extra | No verified diploma program | [tuition and fees](https://is.byu.edu/policies/tuition-and-fees); [high-school courses](https://is.byu.edu/hs) |
 
 **Section verification:** All affirmative claims in this table were checked against the linked official sources on August 20, 2026. A dash identifies a claim that still requires direct official evidence.
 
@@ -63,9 +90,9 @@ These are important because many states do **not** operate a true UTHS equivalen
 
 ---
 
-# 50-state reference
+## 50-state reference
 
-## Alabama
+### Alabama
 
 **🔵 B — ACCESS Virtual Learning**  
 - **Individual:** Yes, through the student's school  
@@ -73,13 +100,14 @@ These are important because many states do **not** operate a true UTHS equivalen
 - **MS → HS:** —; the current public pages do not clearly establish which high-school-credit courses are open to students in grades 7 or 8  
 - **Credit record:** ACCESS sends the numerical grade to the participating school, which records it under local policy  
 - **Pacing:** School-calendar based, with a local facilitator and teacher pacing schedule  
-- **Cost:** No charge for participating Alabama public-school students; the FAQ directs nonpublic schools to contact ACCESS about participation  
+- **Per-course cost:** $0 for participating Alabama public-school students; the FAQ directs nonpublic schools to contact ACCESS about participation  
+- **Full-time/diploma cost:** Not applicable; ACCESS is a supplemental program, and the home district awards the diploma  
 - **Enrollment:** A local counselor submits the request  
 - **Evidence:** [FAQ and enrollment rules](https://accessdl.state.al.us/faq); [2026–27 course listings](https://accessdl.state.al.us/courses); [parent information and grade recording](https://www.accessdl.state.al.us/parents)  
 - **Verified:** August 20, 2026  
 - **Evidence reliability:** **8/10** — current official pages support access, cost, enrollment, and transcript handling, but one student-facing page still says grades 9–12 and current early-high-school-credit eligibility is not explicit.
 
-## Alaska
+### Alaska
 
 **🟡 C — Alaska Digital Academy (AkDA)**  
 - **Individual:** Yes, through a school counselor or district registrar  
@@ -88,11 +116,13 @@ These are important because many states do **not** operate a true UTHS equivalen
 - **Credit record:** High-school credit depends on an agreement between AkDA and the student's regular school  
 - **Pacing:** Flex courses have rolling enrollment; cohort courses have fixed dates  
 - **Residency/access:** Alaska students qualify, but AkDA currently says non-Ketchikan enrollment is accepted only on a limited basis  
+- **Per-course cost:** Not publicly listed; contact AkDA or the student's district  
+- **Full-time/diploma cost:** Not applicable; no AkDA diploma program was verified  
 - **Evidence:** [AkDA FAQ](https://www.alaskadigitalacademy.org/Faqs.aspx); [program overview](https://www.alaskadigitalacademy.org/); [non-Ketchikan notice](https://alaskadigitalacademy.org/Announcements); [course catalog](https://alaskadigitalacademy.org/Courses/Courses)  
 - **Verified:** August 20, 2026  
 - **Evidence reliability:** **9/10** — the official site directly supports the operational claims and clearly identifies the unresolved credit and availability constraints.
 
-## Arizona
+### Arizona
 
 **🟢 A — ASU Prep Digital**  
 - **Individual:** Yes; part-time students may take a single course  
@@ -101,45 +131,49 @@ These are important because many states do **not** operate a true UTHS equivalen
 - **Diploma:** Yes, through full-time high-school enrollment  
 - **College credit:** Concurrent ASU courses are available in the high-school pathway; eligibility and course availability apply  
 - **Pacing:** Flexible, teacher-led online instruction rather than unrestricted self-paced study  
-- **Cost:** Arizona public-school students have state-funded options; the current tuition page limits no-cost part-time coursework and directs out-of-state students to ASU Prep Global Academy  
-- **Evidence:** [course catalog and grade eligibility](https://www.asuprepdigital.org/online-k-12-courses/); [high-school and diploma options](https://www.asuprepdigital.org/online-high-school-program/); [current tuition rules](https://www.asuprepdigital.org/tuition/)  
+- **Per-course cost:** Limited part-time coursework is $0 for eligible Arizona public-school students; Global Academy charges $495 per 0.5 credit for Arizona private-pay students, $520 for U.S. students outside Arizona, and $770 for international students  
+- **Full-time/diploma cost:** $0 for eligible Arizona public-school students; Global Academy annual tuition is $7,400 for Arizona private-pay students, $8,650 for U.S. students outside Arizona, and $10,500 for international students  
+- **Evidence:** [course catalog and grade eligibility](https://www.asuprepdigital.org/online-k-12-courses/); [high-school and diploma options](https://www.asuprepdigital.org/online-high-school-program/); [Arizona tuition](https://www.asuprepdigital.org/tuition/); [2026–27 Global Academy tuition](https://www.asuprepglobalacademy.org/tuition/)  
 - **Verified:** August 20, 2026  
 - **Evidence reliability:** **9/10** — all listed features are supported by current official pages; individual course placement and funding still depend on student type and course availability.
 
-## Arkansas
+### Arkansas
 
 **🔵 B — Arkansas Course Choice + approved digital providers**  
-- **Individual:** Yes  
-- **Grades:** 6–12 under Course Choice  
-- **MS → HS:** Potentially yes* depending on provider/course and district placement  
-- **Credit owner:** Home school  
-- **Notes:** Arkansas's Course Choice system lets public-school students enroll in approved secondary courses beyond those offered by their resident school. Virtual Arkansas is also a major state supplemental provider.  
-- **State provider list:** https://dese.ade.arkansas.gov/Offices/learning-services/curriculum-support/approved-digital-providers  
-- **Virtual Arkansas:** https://virtualarkansas.org/
+- **Individual:** Yes; students request specific courses that are not offered by their resident school  
+- **Grades:** Arkansas public-school students in grades 6–12  
+- **MS → HS:** —; grade-range eligibility alone does not prove that a student in grade 6–8 may take a high-school-credit course  
+- **Credit record:** The resident school approves or denies the request and remains responsible for the student's academic record  
+- **Pacing:** Varies by approved course and provider  
+- **Per-course cost:** $0 to participating families; Course Choice covers tuition, textbooks, and required course materials  
+- **Full-time/diploma cost:** Not applicable; Course Choice is supplemental, not a diploma-granting school  
+- **Evidence:** [Course Choice program](https://dese.ade.arkansas.gov/Offices/learning-services/curriculum-support/course-choice); [family guide and cost coverage](https://dese.ade.arkansas.gov/Files/Course_Choice_Flyer_LS.pdf); [approved digital providers](https://dese.ade.arkansas.gov/Offices/learning-services/curriculum-support/approved-digital-providers)  
+- **Verified:** August 20, 2026  
+- **Evidence reliability:** **9/10** — current state sources establish grades, enrollment, approval, and family cost; early high-school-credit access is left unclaimed because it is not explicit.
 
-## California
+### California
 
 **🟡 C — UC Scout + Stanford Online High School**  
 - **UC Scout:** Individual online UC-approved courses, especially useful for A–G/AP enrichment; confirm transcript/credit acceptance with the home school. https://www.ucscout.org/  
 - **Stanford OHS:** Grades 7–12, including **single-course enrollment**; school is WASC-accredited, but classes are selective, scheduled live seminars and tuition-based. https://ohs.stanford.edu/  
 - **MS → HS:** Stanford OHS clearly supports advanced 7th/8th graders through placement.
 
-## Colorado
+### Colorado
 
 **⚪ D — No close statewide UTHS-style provider verified**  
 Colorado has many district/charter online schools, but a clean statewide, open, individual-course acceleration program comparable to UTHS was not verified in this pass. Use **VLACS, UTHS, UNHS, Mizzou, BYU Independent Study**, or a district-approved provider and obtain written pre-approval for transfer credit.
 
-## Connecticut
+### Connecticut
 
 **⚪ D — No close statewide UTHS-style provider verified**  
 Connecticut districts may offer/approve online coursework, but no strong statewide open-enrollment individual-course analogue was verified in this pass. Consider the nationwide programs above and obtain district/school pre-approval.
 
-## Delaware
+### Delaware
 
 **⚪ D — No close statewide UTHS-style provider verified**  
 Delaware has virtual-school and district offerings, but no statewide independent-course acceleration program comparable to UTHS was verified. Use a nationwide accredited school/provider with written credit pre-approval.
 
-## Florida
+### Florida
 
 **🟢 A — Florida Virtual School (FLVS Flex)**  
 - **Individual:** Yes — this is the core purpose of **FLVS Flex**  
@@ -151,7 +185,7 @@ Delaware has virtual-school and district offerings, but no statewide independent
 - **Official:** https://www.flvs.net/  
 - **Flex:** https://www.flvs.net/flex
 
-## Georgia
+### Georgia
 
 **🔵 B — Georgia Virtual School (GaVS)**  
 - **Individual:** Yes, supplemental model  
@@ -160,7 +194,7 @@ Delaware has virtual-school and district offerings, but no statewide independent
 - **Credit owner:** Home school  
 - **Official:** https://gavirtualschool.org/
 
-## Hawaii
+### Hawaii
 
 **🟡 C — Hawaii DOE E-School / distance-learning options**  
 - **Individual:** Supplemental online courses are available through Hawaii DOE mechanisms  
@@ -169,7 +203,7 @@ Delaware has virtual-school and district offerings, but no statewide independent
 - **State DOE:** https://www.hawaiipublicschools.org/  
 - **Note:** Verify the current E-School course catalog and eligibility with the student's Hawaii public school before relying on it for acceleration.
 
-## Idaho
+### Idaho
 
 **🟢 A — Idaho Digital Learning Alliance (IDLA)**  
 - **Individual:** Yes; statewide supplemental online courses  
@@ -178,7 +212,7 @@ Delaware has virtual-school and district offerings, but no statewide independent
 - **Credit owner:** Home school  
 - **Official:** https://www.idla.org/
 
-## Illinois
+### Illinois
 
 **🟡 C — Illinois Virtual Schools & Academy / local approved options**  
 - **Individual:** Supplemental online coursework available through participating schools  
@@ -187,33 +221,33 @@ Delaware has virtual-school and district offerings, but no statewide independent
 - **Official:** https://www.ilvirtual.org/  
 - **Note:** Confirm current statewide eligibility and whether the student's district participates.
 
-## Indiana
+### Indiana
 
 **🟢 A — Indiana University High School + Indiana Online**  
 - **IUHS:** Accredited university-run high school with individual courses and diploma pathway: https://iuhighschool.iu.edu/  
 - **Indiana Online:** Accredited online-course provider with grades 6–12 courses; its catalog includes some **high-school courses recommended for grade 7 or 8**. Final score is sent to the home school, which decides the actual credit/grade. https://indianaonline.org/  
 - **MS → HS:** Yes* with appropriate course and school acceptance.
 
-## Iowa
+### Iowa
 
 **🟡 C — Iowa district online schools / state-approved online-school list**  
 Iowa publishes an official list of approved online public/nonpublic schools, many serving grades 6–12 or K–12. Most are enrollment-based rather than a single statewide UTHS-style course provider.  
 - **State information:** https://educate.iowa.gov/  
 - **Strategy:** Find an approved program willing to accept part-time/supplemental enrollment, or use a nationwide provider with home-school pre-approval.
 
-## Kansas
+### Kansas
 
 **⚪ D — No close statewide UTHS-style individual-course provider verified**  
 Kansas has numerous district-run virtual schools, but this pass did not verify a statewide open individual-course acceleration system. Use a local virtual program or nationwide provider with written transfer-credit approval.
 
-## Kentucky
+### Kentucky
 
 **🟡 C — District-approved online courses + statutory middle-school acceleration**  
 Kentucky gives districts substantial control over online providers, but state guidance is notably friendly to acceleration: Kentucky law requires districts to accept qualifying high-school-equivalent coursework completed in **grades 5–8** when statutory performance requirements are met.  
 - **State education:** https://www.education.ky.gov/  
 - **Practical approach:** Have the district approve a credible online provider in advance, then document that it meets Kentucky's high-school-equivalent rules.
 
-## Louisiana
+### Louisiana
 
 **🟢 A — Louisiana Course Choice**  
 - **Individual:** Yes  
@@ -223,24 +257,24 @@ Kentucky gives districts substantial control over online providers, but state gu
 - **Cost:** Approved coursework can be free to eligible public-school students  
 - **Official:** https://doe.louisiana.gov/families-and-students/preparing-to-graduate/course-choice
 
-## Maine
+### Maine
 
 **⚪ D — No close statewide UTHS-style provider verified**  
 Maine students may access virtual/online courses through districts and regional arrangements, but no single open statewide individual-course program comparable to UTHS was verified in this pass. Nationwide programs are the cleaner fallback.
 
-## Maryland
+### Maryland
 
 **⚪ D — District-centered virtual learning**  
 Maryland virtual-course access is largely district/local-system based rather than a single statewide open supplemental school. Check the local district first; otherwise use a nationwide accredited provider with written pre-approval.
 
-## Massachusetts
+### Massachusetts
 
 **🟡 C — VHS Learning / district partnerships**  
 Massachusetts is home to **VHS Learning**, a long-running nonprofit online-course network used by schools across the U.S. It is usually accessed through a participating school rather than direct UTHS-style transcript ownership.  
 - **Official:** https://www.vhslearning.org/  
 - **MS → HS:** Ask the home school and VHS about prerequisites/grade eligibility for the intended HS course.
 
-## Michigan
+### Michigan
 
 **🟢 A — Michigan Virtual**  
 - **Individual:** Yes; over 200 middle/high-school online courses  
@@ -250,14 +284,14 @@ Massachusetts is home to **VHS Learning**, a long-running nonprofit online-cours
 - **Public-school law:** Michigan's Section 21f generally permits eligible public-school students in grades 6–12 to take up to two online courses per term, subject to statutory conditions  
 - **Official:** https://michiganvirtual.org/students/courses
 
-## Minnesota
+### Minnesota
 
 **🔵 B — State-approved supplemental online providers**  
 Minnesota maintains a list of approved supplemental online providers. Several serve grades **6–12**, and some offer part-time study.  
 - **State:** https://education.mn.gov/  
 - **Useful approach:** Choose a current state-approved supplemental provider that serves the student's grade and has the desired HS course; confirm acceleration/credit treatment with the home district.
 
-## Mississippi
+### Mississippi
 
 **🔵 B — Mississippi Virtual Public School (MVPS)**  
 - **Individual:** State supplemental virtual-course model  
@@ -266,7 +300,7 @@ Minnesota maintains a list of approved supplemental online providers. Several se
 - **Official / state:** https://www.mdek12.org/  
 - **Note:** Search the current MVPS catalog and enrollment rules through MDE before enrollment.
 
-## Missouri
+### Missouri
 
 **🟢 A — Mizzou Academy / University of Missouri High School**  
 - **Individual:** Yes  
@@ -275,7 +309,7 @@ Minnesota maintains a list of approved supplemental online providers. Several se
 - **MS → HS:** Ask Mizzou for placement into the specific HS course; do not assume all HS courses are open by age alone  
 - **Official:** https://mizzouacademy.missouri.edu/
 
-## Montana
+### Montana
 
 **🔵 B — Montana Digital Academy (MTDA)**  
 - **Individual:** Statewide online-course provider used by Montana schools  
@@ -283,7 +317,7 @@ Minnesota maintains a list of approved supplemental online providers. Several se
 - **MS → HS:** Possible* with local-school approval/prerequisites  
 - **Official:** https://mtda.org/
 
-## Nebraska
+### Nebraska
 
 **🟢 A — University of Nebraska High School (UNHS)**  
 - **Individual:** Yes  
@@ -293,14 +327,14 @@ Minnesota maintains a list of approved supplemental online providers. Several se
 - **MS → HS:** Ask UNHS about minimum age/placement for the intended course and ask the student's school to pre-approve transfer credit  
 - **Official:** https://highschool.nebraska.edu/
 
-## Nevada
+### Nevada
 
 **🟡 C — Nevada Learning Academy / district virtual options**  
 Nevada has substantial virtual-school availability, but supplemental access is often district-dependent.  
 - **Example:** Nevada Learning Academy at CCSD: https://www.nvlearningacademy.net/  
 - **MS → HS:** Confirm part-time eligibility and whether a middle-school student can enroll in the desired credit-bearing HS course.
 
-## New Hampshire
+### New Hampshire
 
 **🟢 A+ — VLACS (Virtual Learning Academy Charter School)**  
 This is one of the closest matches in the country for your use case.  
@@ -313,24 +347,24 @@ This is one of the closest matches in the country for your use case.
 - **Official:** https://vlacs.org/  
 - **Middle school:** https://vlacs.org/programs/middle-school/
 
-## New Jersey
+### New Jersey
 
 **⚪ D — No close statewide UTHS-style provider verified**  
 New Jersey does not have an obvious statewide public supplemental program comparable to FLVS/VLACS. Look first at district-approved virtual providers; otherwise use nationwide options with written transfer-credit approval.
 
-## New Mexico
+### New Mexico
 
 **🟡 C — district / statewide digital-learning infrastructure**  
 New Mexico has state-supported digital-learning infrastructure and district virtual programs, but a current open UTHS-like individual-course school was not verified in this pass.  
 - **State education:** https://webnew.ped.state.nm.us/  
 - **Recommendation:** verify current state-approved online-course options with the student's district, or use a nationwide provider.
 
-## New York
+### New York
 
 **⚪ D — No statewide public UTHS-style individual-course school verified**  
 New York has private online schools and school/district partnerships, but no statewide open supplemental course system comparable to FLVS/VLACS was verified. Nationwide accredited providers are usually the cleaner option, subject to the student's school accepting the credit.
 
-## North Carolina
+### North Carolina
 
 **🔵 B — North Carolina Virtual Public School (NCVPS)**  
 - **Individual:** Yes, through the student's NC school  
@@ -340,7 +374,7 @@ New York has private online schools and school/district partnerships, but no sta
 - **Official:** https://ncvps.org/  
 - **MS → HS:** School/district approval is essential.
 
-## North Dakota
+### North Dakota
 
 **🟢 A — North Dakota Center for Distance Education (NDCDE)**  
 North Dakota's state distance-education school is one of the strongest leads for independent online coursework.  
@@ -350,14 +384,14 @@ North Dakota's state distance-education school is one of the strongest leads for
 - **MS → HS:** Ask about specific course prerequisites and early HS credit  
 - **Official:** https://www.ndcde.org/
 
-## Ohio
+### Ohio
 
 **🟡 C — district/e-school options + local acceleration policy**  
 Ohio has many public e-schools, but its model is generally full enrollment rather than a single statewide supplemental-course provider. Ohio districts can provide HS-level coursework to qualified middle-school students under state acceleration rules.  
 - **State education:** https://education.ohio.gov/  
 - **Strategy:** Use the district's approved online course/vendor or a nationwide program that the district agrees to transcript.
 
-## Oklahoma
+### Oklahoma
 
 **🔵 B — Supplemental Online Course Program / approved providers**  
 Oklahoma law provides a framework for **supplemental online courses** through approved offerings.  
@@ -366,19 +400,19 @@ Oklahoma law provides a framework for **supplemental online courses** through ap
 - **State education:** https://sde.ok.gov/  
 - **Search term:** “Supplemental Online Course Program” / approved online course providers.
 
-## Oregon
+### Oregon
 
 **🟡 C — district-approved virtual coursework / state virtual options**  
 Oregon has online schools and district virtual offerings, but no single statewide individual-course program as clean as FLVS or VLACS was verified in this pass.  
 - **State education:** https://www.oregon.gov/ode/  
 - **Recommendation:** Ask the resident district for approved supplemental online providers and early-HS-credit policy before purchasing an outside course.
 
-## Pennsylvania
+### Pennsylvania
 
 **⚪ D — cyber charter ecosystem is mostly full-time**  
 Pennsylvania has a large statewide cyber-charter ecosystem, but those schools generally expect enrollment rather than functioning as an independent single-course provider. For course-by-course acceleration, use the home district's approved provider or a nationwide school such as VLACS/UTHS/UNHS/Mizzou/BYU with written pre-approval.
 
-## Rhode Island
+### Rhode Island
 
 **🟢 A — All Course Network (ACN)**  
 - **Individual:** Yes  
@@ -387,7 +421,7 @@ Pennsylvania has a large statewide cyber-charter ecosystem, but those schools ge
 - **MS → HS:** Strong candidate — grade 7/8 students are explicitly within the current credit-bearing program  
 - **Official:** https://ride.ri.gov/students-families/education-programs/all-course-network
 
-## South Carolina
+### South Carolina
 
 **🟢 A — VirtualSC**  
 - **Individual:** Yes; explicitly supplemental, not a school  
@@ -399,21 +433,21 @@ Pennsylvania has a large statewide cyber-charter ecosystem, but those schools ge
 - **Official:** https://virtualsc.org/  
 - **State description:** https://www.ed.sc.gov/districts-schools/virtual-education/virtualsc/
 
-## South Dakota
+### South Dakota
 
 **🟡 C — South Dakota Virtual School / approved course providers**  
 South Dakota maintains virtual-course access through state/district mechanisms.  
 - **State education:** https://doe.sd.gov/  
 - **Recommendation:** Check the current South Dakota Virtual School course list, grade restrictions, and school approval process; confirm whether the desired HS course can be transcripted for a 7th/8th grader.
 
-## Tennessee
+### Tennessee
 
 **🟡 C — district virtual programs / state-approved options**  
 Tennessee has full-time virtual schools and district online programs, but a statewide open single-course analogue to FLVS/VLACS was not verified in this pass.  
 - **State education:** https://www.tn.gov/education.html  
 - **Recommendation:** Ask the resident district which virtual courses/providers it will accept for early high-school credit.
 
-## Texas
+### Texas
 
 **🟢 A+ — University of Texas High School (UTHS)**  
 - **Individual:** Yes  
@@ -426,7 +460,7 @@ Tennessee has full-time virtual schools and district online programs, but a stat
 
 **Also:** Texas Virtual School Network (TxVSN) can provide supplemental online HS courses through participating Texas schools: https://www.txvsn.org/
 
-## Utah
+### Utah
 
 **🟢 A — Statewide Online Education Program (SOEP)**  
 Utah has one of the strongest statutory frameworks for this use case.  
@@ -436,14 +470,14 @@ Utah has one of the strongest statutory frameworks for this use case.
 - **Current catalog:** https://schools.utah.gov/soep/  
 - **Note:** Credit-recognition requirements depend on program rules, primary school, and early-graduation documentation.
 
-## Vermont
+### Vermont
 
 **🟡 C — school-arranged virtual learning / national partners**  
 Vermont has historically used cooperative and national virtual providers (including VHS Learning and VLACS) through schools rather than maintaining a dominant statewide UTHS-style school.  
 - **State education:** https://education.vermont.gov/  
 - **Recommendation:** Ask the local school which virtual providers it will transcript; VLACS is particularly relevant because it enrolls out-of-state part-time students.
 
-## Virginia
+### Virginia
 
 **🔵 B — Virtual Virginia**  
 - **Individual:** Supplemental coursework through Virginia schools  
@@ -452,14 +486,14 @@ Vermont has historically used cooperative and national virtual providers (includ
 - **Official:** https://virtualvirginia.org/  
 - **Credit owner:** Home school / enrolling division.
 
-## Washington
+### Washington
 
 **🟡 C — state-approved online-course providers / district programs**  
 Washington maintains an approval framework for online school programs and course providers, but access and transcript treatment are often district-specific.  
 - **Office of Superintendent of Public Instruction:** https://ospi.k12.wa.us/  
 - **Recommendation:** Use OSPI's current approved-online-provider information and obtain written district approval for early HS credit.
 
-## West Virginia
+### West Virginia
 
 **🔵 B — West Virginia Virtual School**  
 - **Individual:** State virtual coursework is designed to expand course access through local schools  
@@ -467,14 +501,14 @@ Washington maintains an approval framework for online school programs and course
 - **State:** https://wvde.us/  
 - **Search:** “West Virginia Virtual School” and current course catalog.
 
-## Wisconsin
+### Wisconsin
 
 **🟡 C — Wisconsin Virtual School / district partnerships**  
 Wisconsin has statewide virtual-course infrastructure used by districts, plus many virtual charter schools. Supplemental access is usually arranged through a school/district.  
 - **Wisconsin Virtual School:** https://wisconsinvirtualschool.org/  
 - **MS → HS:** Confirm local approval and intended transcript treatment before enrolling.
 
-## Wyoming
+### Wyoming
 
 **🟡 C — Wyoming Switchboard / district virtual education**  
 Wyoming supports virtual education through approved district programs and statewide coordination rather than a single UTHS-style independent high school.  
@@ -483,7 +517,7 @@ Wyoming supports virtual education through approved district programs and statew
 
 ---
 
-# Strongest programs for a 7th/8th grader trying to get ahead
+## Strongest programs for a 7th/8th grader trying to get ahead
 
 If the immediate goal is something like **Algebra I → Geometry → Algebra II earlier**, **Biology/Chemistry early**, a **world-language sequence**, or eventually **AP/dual credit**, start with these:
 
@@ -500,7 +534,7 @@ If the immediate goal is something like **Algebra I → Geometry → Algebra II 
 
 ---
 
-# Suggested acceleration checklist
+## Suggested acceleration checklist
 
 Before enrolling a 7th/8th grader in a high-school course, ask the **home school** these exact questions:
 
@@ -519,7 +553,7 @@ Get the answer **in writing** before paying tuition.
 
 ---
 
-# Research notes / primary evidence used for the high-confidence entries
+## Research notes / primary evidence used for the high-confidence entries
 
 These links are included so future maintainers can re-check policies as they change.
 
@@ -550,13 +584,13 @@ These links are included so future maintainers can re-check policies as they cha
 
 ---
 
-# Maintainer status
+## Maintainer status
 
 This is a **reference/research project, not legal or academic-placement advice**. Programs, tuition, state funding, accreditation, course catalogs, age eligibility, and transfer-credit rules change frequently.
 
 High-confidence entries (`A` / many `B` entries) have direct evidence of supplemental enrollment or early-credit potential. `C`/`D` entries are intentionally conservative: they identify a useful state lead without claiming UTHS-equivalent flexibility that has not yet been verified.
 
-## Contributions welcome
+### Contributions welcome
 
 For a pull request that upgrades a state, please include:
 
